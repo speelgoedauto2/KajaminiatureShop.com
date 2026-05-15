@@ -7,7 +7,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div>
             <h3 className="font-['Playfair_Display'] text-primary text-3xl mb-2">
-              Kaja<span className="italic">Miniature</span>Shop
+              KajaMiniatureShop
             </h3>
             <p className="text-sm text-muted-foreground">
               Handmade miniatures in 1:6 to 1:24 scale

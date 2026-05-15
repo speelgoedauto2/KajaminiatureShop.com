@@ -17,6 +17,7 @@ import FlowersImage from "../../imports/BosBloemenHoofd.png";
 import WateringCanImage from "../../imports/GieterHoofd.png";
 import ChairImage from "../../imports/StoelHoofd-1.png";
 import ChickenImage from "../../imports/KipfiletHoofd.png";
+import BeansImage from "../../imports/BeansHoofd.png";
 
 export function HomePage() {
   const featuredWorks = [
@@ -24,46 +25,55 @@ export function HomePage() {
       image: PlantImage,
       category: "Miniature Plants",
       title: "Calathea Plant",
+      scale: "1:24",
     },
     {
       image: PeachesImage,
       category: "Miniature Food",
       title: "Fresh Peaches",
+      scale: "1:20",
     },
     {
       image: FlowersImage,
       category: "Miniature Plants",
       title: "Bouquet of Flowers",
+      scale: "1:12",
     },
     {
       image: WateringCanImage,
       category: "Dollhouse Details",
       title: "Watering Can",
+      scale: "1:12",
     },
     {
       image: ChairImage,
       category: "Dollhouse Details",
       title: "Wooden Chair",
+      scale: "1:24",
     },
     {
       image: CraftTableImage,
       category: "Dollhouse Details",
       title: "Craft Table Scene",
+      scale: "1:24",
     },
     {
       image: BreadboardImage,
       category: "Handmade Accessories",
       title: "Bread Board",
+      scale: "1:12",
     },
     {
       image: BreadboardTwoImage,
       category: "Handmade Accessories",
-      title: "Bread Board, Styled",
+      title: "Banana Board",
+      scale: "1:12",
     },
     {
-      image: ChairImage,
-      category: "Dollhouse Details",
-      title: "Wooden Chair, Detail",
+      image: BeansImage,
+      category: "Miniature Food",
+      title: "Bowl of Peas",
+      scale: "1:12",
     },
   ];
 
@@ -83,7 +93,7 @@ export function HomePage() {
                 <h1 className="text-5xl sm:text-6xl lg:text-7xl tracking-tight leading-[1.05]">
                   Tiny worlds,
                   <br />
-                  <span className="italic text-primary">handmade</span> with care.
+                  <span className="text-primary">handmade</span> with care.
                 </h1>
                 <p className="text-lg text-muted-foreground max-w-xl">
                   Detailed miniatures in scales 1:6 to 1:24, sculpted from polymer clay,
@@ -98,7 +108,7 @@ export function HomePage() {
                     document.getElementById("work")?.scrollIntoView({ behavior: "smooth" })
                   }
                 >
-                  View Featured Work
+                  View Portfolio
                 </Button>
                 <Button size="lg" variant="outline" asChild>
                   <a href={VINTED_URL} target="_blank" rel="noopener noreferrer">
@@ -130,7 +140,7 @@ export function HomePage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <p className="text-xs uppercase tracking-[0.25em] text-primary mb-3">Selected Pieces</p>
-            <h2 className="text-3xl sm:text-4xl mb-4">Featured Work</h2>
+            <h2 className="text-3xl sm:text-4xl mb-4">Portfolio</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
               A small selection of recent pieces, showing the kind of detail and finish I love
               to put into every miniature.
@@ -153,7 +163,12 @@ export function HomePage() {
                   <p className="text-xs uppercase tracking-wide text-muted-foreground mb-1">
                     {work.category}
                   </p>
-                  <h3 className="text-lg">{work.title}</h3>
+                  <div className="flex items-baseline justify-between gap-3">
+                    <h3 className="text-lg">{work.title}</h3>
+                    <span className="text-sm text-primary tracking-wide flex-shrink-0">
+                      {work.scale}
+                    </span>
+                  </div>
                 </div>
               </Card>
             ))}
@@ -331,7 +346,8 @@ export function HomePage() {
             <div>
               <h2 className="text-3xl sm:text-4xl mb-4">Where to Find My Work</h2>
               <p className="text-lg text-muted-foreground">
-                Browse and buy my handmade miniatures through my official shops.
+                See more of my work on Vinted & Etsy. Browse and buy my handmade miniatures
+                through the links below.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -21,7 +21,7 @@ export function Header() {
         <div className="flex h-16 sm:h-20 items-center justify-between gap-3">
           <Link to="/" className="flex items-center min-w-0">
             <span className="font-['Playfair_Display'] text-primary text-2xl sm:text-3xl tracking-tight leading-none truncate">
-              Kaja<span className="italic">Miniature</span>Shop
+              KajaMiniatureShop
             </span>
           </Link>
 
