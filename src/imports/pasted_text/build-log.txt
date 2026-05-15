@@ -1,0 +1,171 @@
+2026-05-15T12:13:28.152Z	Initializing build environment...
+2026-05-15T12:13:28.152Z	Initializing build environment...
+2026-05-15T12:13:31.284Z	Success: Finished initializing build environment
+2026-05-15T12:13:31.947Z	Cloning repository...
+2026-05-15T12:13:34.970Z	Detected the following tools from environment: npm@10.9.2, nodejs@22.16.0
+2026-05-15T12:13:34.972Z	Restoring from dependencies cache
+2026-05-15T12:13:34.973Z	Restoring from build output cache
+2026-05-15T12:13:35.088Z	Installing project dependencies: npm clean-install --progress=false
+2026-05-15T12:13:45.998Z	
+2026-05-15T12:13:45.998Z	added 288 packages, and audited 289 packages in 10s
+2026-05-15T12:13:45.998Z	
+2026-05-15T12:13:45.999Z	37 packages are looking for funding
+2026-05-15T12:13:45.999Z	  run `npm fund` for details
+2026-05-15T12:13:46.005Z	
+2026-05-15T12:13:46.005Z	1 high severity vulnerability
+2026-05-15T12:13:46.005Z	
+2026-05-15T12:13:46.005Z	To address all issues, run:
+2026-05-15T12:13:46.005Z	  npm audit fix --force
+2026-05-15T12:13:46.005Z	
+2026-05-15T12:13:46.005Z	Run `npm audit` for details.
+2026-05-15T12:13:47.157Z	Executing user build command: npm run build
+2026-05-15T12:13:47.363Z	
+2026-05-15T12:13:47.363Z	> @figma/my-make-file@0.0.1 build
+2026-05-15T12:13:47.364Z	> vite build
+2026-05-15T12:13:47.364Z	
+2026-05-15T12:13:47.715Z	vite v6.3.5 building for production...
+2026-05-15T12:13:47.785Z	transforming...
+2026-05-15T12:13:50.361Z	✓ 1688 modules transformed.
+2026-05-15T12:13:50.711Z	rendering chunks...
+2026-05-15T12:13:50.734Z	computing gzip size...
+2026-05-15T12:13:50.749Z	dist/index.html                                   0.52 kB │ gzip:   0.33 kB
+2026-05-15T12:13:50.749Z	dist/assets/Plant_CalatheaHoofd-D0Owgbrf.png  1,947.85 kB
+2026-05-15T12:13:50.749Z	dist/assets/PerzikkenHoofd-DbC_H0a0.png       1,956.95 kB
+2026-05-15T12:13:50.749Z	dist/assets/GieterHoofd-phUFrVek.png          2,004.69 kB
+2026-05-15T12:13:50.749Z	dist/assets/StoelHoofd-1-CHtZl49n.png         2,023.28 kB
+2026-05-15T12:13:50.750Z	dist/assets/KipfiletHoofd-QChowhTF.png        2,041.57 kB
+2026-05-15T12:13:50.750Z	dist/assets/BroodplankHoofd-1-DbMso4wY.png    2,044.90 kB
+2026-05-15T12:13:50.750Z	dist/assets/KnutselTafelHoofd-BfWEk4I5.png    2,081.76 kB
+2026-05-15T12:13:50.750Z	dist/assets/BosBloemenHoofd-FPcIDRQK.png      2,195.13 kB
+2026-05-15T12:13:50.750Z	dist/assets/BroodplankHoofd-ByE2Ktyh.png      2,339.90 kB
+2026-05-15T12:13:50.750Z	dist/assets/index-BVuw9oH_.css                   98.45 kB │ gzip:  15.68 kB
+2026-05-15T12:13:50.750Z	dist/assets/index-DSeofwie.js                   319.42 kB │ gzip: 102.41 kB
+2026-05-15T12:13:50.750Z	✓ built in 3.00s
+2026-05-15T12:13:50.824Z	Success: Build command completed
+2026-05-15T12:13:51.288Z	Executing user deploy command: npx wrangler deploy
+2026-05-15T12:13:52.545Z	npm warn exec The following package was not found and will be installed: wrangler@4.92.0
+2026-05-15T12:14:11.946Z	
+2026-05-15T12:14:11.947Z	 ⛅️ wrangler 4.92.0
+2026-05-15T12:14:11.948Z	───────────────────
+2026-05-15T12:14:12.175Z	
+2026-05-15T12:14:12.176Z	Detected Project Settings:
+2026-05-15T12:14:12.176Z	 - Worker Name: kajaminiatureshop
+2026-05-15T12:14:12.176Z	 - Framework: Vite
+2026-05-15T12:14:12.176Z	 - Build Command: npm run build
+2026-05-15T12:14:12.176Z	 - Output Directory: dist
+2026-05-15T12:14:12.176Z	
+2026-05-15T12:14:12.176Z	? Do you want to modify these settings?
+2026-05-15T12:14:12.176Z	🤖 Using fallback value in non-interactive context: no
+2026-05-15T12:14:12.179Z	
+2026-05-15T12:14:12.180Z	📦 Install packages:
+2026-05-15T12:14:12.181Z	 - wrangler (devDependency)
+2026-05-15T12:14:12.181Z	
+2026-05-15T12:14:12.181Z	📝 Update package.json scripts:
+2026-05-15T12:14:12.183Z	 - "deploy": "npm run build && wrangler deploy"
+2026-05-15T12:14:12.183Z	 - "preview": "npm run build && wrangler dev"
+2026-05-15T12:14:12.183Z	
+2026-05-15T12:14:12.183Z	📄 Create wrangler.jsonc:
+2026-05-15T12:14:12.184Z	  {
+2026-05-15T12:14:12.184Z	    "$schema": "node_modules/wrangler/config-schema.json",
+2026-05-15T12:14:12.184Z	    "name": "kajaminiatureshop",
+2026-05-15T12:14:12.184Z	    "compatibility_date": "2026-05-15",
+2026-05-15T12:14:12.184Z	    "observability": {
+2026-05-15T12:14:12.184Z	      "enabled": true
+2026-05-15T12:14:12.184Z	    },
+2026-05-15T12:14:12.184Z	    "assets": {
+2026-05-15T12:14:12.188Z	      "not_found_handling": "single-page-application"
+2026-05-15T12:14:12.188Z	    },
+2026-05-15T12:14:12.188Z	    "compatibility_flags": [
+2026-05-15T12:14:12.188Z	      "nodejs_compat"
+2026-05-15T12:14:12.189Z	    ]
+2026-05-15T12:14:12.189Z	  }
+2026-05-15T12:14:12.189Z	
+2026-05-15T12:14:12.199Z	🛠️  Configuring project for Vite
+2026-05-15T12:14:12.199Z	
+2026-05-15T12:14:12.200Z	? Proceed with setup?
+2026-05-15T12:14:12.200Z	🤖 Using fallback value in non-interactive context: yes
+2026-05-15T12:14:20.737Z	├ Adding Wrangler files to the .gitignore file
+2026-05-15T12:14:20.737Z	│ created .gitignore file
+2026-05-15T12:14:20.737Z	│
+2026-05-15T12:14:20.737Z	[build] Running: npm run build
+2026-05-15T12:14:20.955Z	[build] 
+2026-05-15T12:14:20.956Z	[build] > @figma/my-make-file@0.0.1 build
+2026-05-15T12:14:20.956Z	[build] > vite build
+2026-05-15T12:14:20.956Z	[build] 
+2026-05-15T12:14:20.957Z	[build] 
+2026-05-15T12:14:22.592Z	[build] vite v6.3.5 building for production...
+2026-05-15T12:14:22.593Z	[build] 
+2026-05-15T12:14:22.655Z	[build] transforming...
+2026-05-15T12:14:22.656Z	[build] 
+2026-05-15T12:14:25.873Z	[build] ✓ 1688 modules transformed.
+2026-05-15T12:14:25.874Z	[build] 
+2026-05-15T12:14:26.172Z	[build] rendering chunks...
+2026-05-15T12:14:26.173Z	[build] 
+2026-05-15T12:14:26.280Z	[build] computing gzip size...
+2026-05-15T12:14:26.280Z	[build] 
+2026-05-15T12:14:26.349Z	[build] dist/.assetsignore                                0.02 kB
+2026-05-15T12:14:26.351Z	[build] dist/index.html                                   0.52 kB │ gzip:   0.33 kB
+2026-05-15T12:14:26.352Z	[build] 
+2026-05-15T12:14:26.355Z	[build] dist/wrangler.json                                1.21 kB │ gzip:   0.61 kB
+2026-05-15T12:14:26.355Z	[build] dist/assets/Plant_CalatheaHoofd-D0Owgbrf.png  1,947.85 kB
+2026-05-15T12:14:26.359Z	[build] dist/assets/PerzikkenHoofd-DbC_H0a0.png       1,956.95 kB
+2026-05-15T12:14:26.359Z	[build] dist/assets/GieterHoofd-phUFrVek.png          2,004.69 kB
+2026-05-15T12:14:26.359Z	[build] dist/assets/StoelHoofd-1-CHtZl49n.png         2,023.28 kB
+2026-05-15T12:14:26.359Z	[build] dist/assets/KipfiletHoofd-QChowhTF.png        2,041.57 kB
+2026-05-15T12:14:26.360Z	[build] dist/assets/BroodplankHoofd-1-DbMso4wY.png    2,044.90 kB
+2026-05-15T12:14:26.360Z	[build] dist/assets/KnutselTafelHoofd-BfWEk4I5.png    2,081.76 kB
+2026-05-15T12:14:26.360Z	[build] dist/assets/BosBloemenHoofd-FPcIDRQK.png      2,195.13 kB
+2026-05-15T12:14:26.360Z	[build] dist/assets/BroodplankHoofd-ByE2Ktyh.png      2,339.90 kB
+2026-05-15T12:14:26.360Z	[build] dist/assets/index-BVuw9oH_.css                   98.45 kB │ gzip:  15.68 kB
+2026-05-15T12:14:26.360Z	[build] dist/assets/index-DSeofwie.js                   319.42 kB │ gzip: 102.41 kB
+2026-05-15T12:14:26.360Z	[build] 
+2026-05-15T12:14:26.363Z	[build] ✓ built in 3.74s
+2026-05-15T12:14:26.363Z	[build] 
+2026-05-15T12:14:26.503Z	Using redirected Wrangler configuration.
+2026-05-15T12:14:26.504Z	 - Configuration being used: "dist/wrangler.json"
+2026-05-15T12:14:26.504Z	 - Original user's configuration: "wrangler.jsonc"
+2026-05-15T12:14:26.504Z	 - Deploy configuration file: ".wrangler/deploy/config.json"
+2026-05-15T12:14:27.040Z	🌀 Building list of assets...
+2026-05-15T12:14:27.040Z	✨ Read 15 files from the assets directory /opt/buildhome/repo/dist
+2026-05-15T12:14:27.194Z	🌀 Starting asset upload...
+2026-05-15T12:14:29.583Z	🌀 Found 12 new or modified static assets to upload. Proceeding with upload...
+2026-05-15T12:14:29.583Z	+ /index.html
+2026-05-15T12:14:29.583Z	+ /assets/Plant_CalatheaHoofd-D0Owgbrf.png
+2026-05-15T12:14:29.583Z	+ /assets/StoelHoofd-1-CHtZl49n.png
+2026-05-15T12:14:29.583Z	+ /assets/KnutselTafelHoofd-BfWEk4I5.png
+2026-05-15T12:14:29.583Z	+ /assets/index-BVuw9oH_.css
+2026-05-15T12:14:29.583Z	+ /assets/PerzikkenHoofd-DbC_H0a0.png
+2026-05-15T12:14:29.583Z	+ /assets/KipfiletHoofd-QChowhTF.png
+2026-05-15T12:14:29.583Z	+ /assets/BosBloemenHoofd-FPcIDRQK.png
+2026-05-15T12:14:29.586Z	+ /assets/index-DSeofwie.js
+2026-05-15T12:14:29.587Z	+ /assets/GieterHoofd-phUFrVek.png
+2026-05-15T12:14:29.588Z	+ /assets/BroodplankHoofd-1-DbMso4wY.png
+2026-05-15T12:14:29.588Z	+ /assets/BroodplankHoofd-ByE2Ktyh.png
+2026-05-15T12:14:31.744Z	Uploaded 4 of 12 assets
+2026-05-15T12:14:31.928Z	Uploaded 8 of 12 assets
+2026-05-15T12:14:32.403Z	Uploaded 12 of 12 assets
+2026-05-15T12:14:32.403Z	✨ Success! Uploaded 12 files (2.82 sec)
+2026-05-15T12:14:32.403Z	
+2026-05-15T12:14:32.403Z	Total Upload: 0.33 KiB / gzip: 0.24 KiB
+2026-05-15T12:14:33.931Z	Uploaded kajaminiatureshop (7.06 sec)
+2026-05-15T12:14:34.491Z	▲ [WARNING] Because 'workers_dev' is not in your Wrangler file, it will be enabled for this deployment by default.
+2026-05-15T12:14:34.498Z	
+2026-05-15T12:14:34.499Z	  To override this setting, you can disable workers.dev by explicitly setting 'workers_dev = false' in your Wrangler file.
+2026-05-15T12:14:34.499Z	
+2026-05-15T12:14:34.499Z	
+2026-05-15T12:14:34.499Z	▲ [WARNING] Because your 'workers.dev' route is enabled and your 'preview_urls' setting is not in your Wrangler file, Preview URLs will be enabled for this deployment by default.
+2026-05-15T12:14:34.499Z	
+2026-05-15T12:14:34.499Z	  To override this setting, you can disable Preview URLs by explicitly setting 'preview_urls = false' in your Wrangler file.
+2026-05-15T12:14:34.499Z	
+2026-05-15T12:14:34.499Z	
+2026-05-15T12:14:34.499Z	Deployed kajaminiatureshop triggers (0.56 sec)
+2026-05-15T12:14:34.499Z	  https://kajaminiatureshop.theo-van-est.workers.dev
+2026-05-15T12:14:34.499Z	Current Version ID: 7218b669-8432-4030-8fea-25257d970c5e
+2026-05-15T12:14:34.505Z	
+2026-05-15T12:14:34.505Z	Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+2026-05-15T12:14:34.600Z	Success: Deploy command completed
+2026-05-15T12:14:34.603Z	Uploading to dependency cache
+2026-05-15T12:14:34.606Z	Skipping build output cache as it's not supported for your project
+2026-05-15T12:14:39.602Z	Success: Dependencies uploaded to build cache.
+2026-05-15T12:14:39.807Z	✨ Success! Build completed.
+2026-05-15T12:14:39.880Z	Detected wrangler autoconfig generated changes to your project. Please run 'npx wrangler setup' in your repo and commit the changes.
